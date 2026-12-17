@@ -1,2 +1,6 @@
 hii
+<<<<<<< HEAD
 hii 3
+=======
+hii 2
+>>>>>>> 01a22c6 (added hi 2)
